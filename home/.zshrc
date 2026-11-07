@@ -25,6 +25,7 @@
 	export PATH=/$PATH:$HOME/.local/bin
   export PATH=$PATH:$HOME/Developer/PlaydateSDK/C_API
   export PATH=$PATH:$HOME/.composer/vendor/bin
+  export PATH=$PATH:$HOME/.cargo/bin
   export PATH="$PATH:$(npm config get prefix)/bin"
 
 
